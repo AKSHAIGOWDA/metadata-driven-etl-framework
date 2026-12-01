@@ -1,0 +1,27 @@
+{
+  "tables": [
+    {
+      "name": "fact_orders",
+      "source_path": "data/orders.csv",
+      "primary_key": "order_id",
+      "watermark_column": "updated_at",
+      "depends_on": ["dim_customers"],
+      "max_retries": 2,
+      "validations": {
+        "not_null": ["order_id", "customer_id", "amount_usd"],
+        "positive": ["amount_usd"]
+      }
+    },
+    {
+      "name": "dim_customers",
+      "source_path": "data/customers.csv",
+      "primary_key": "customer_id",
+      "watermark_column": "updated_at",
+      "depends_on": [],
+      "max_retries": 2,
+      "validations": {
+        "not_null": ["customer_id", "email"]
+      }
+    }
+  ]
+}

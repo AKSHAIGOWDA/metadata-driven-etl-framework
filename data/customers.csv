@@ -1,0 +1,4 @@
+customer_id,full_name,email,tier,updated_at
+CUST-01,Aarav Sharma,aarav@example.com,GOLD,2026-11-01T08:00:00Z
+CUST-02,Meera Nair,meera@example.com,PLATINUM,2026-11-01T09:00:00Z
+CUST-03,Rohan Verma,rohan@example.com,SILVER,2026-11-02T10:00:00Z
